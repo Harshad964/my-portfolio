@@ -1,0 +1,16 @@
+OrderID,CustomerName,Region,Category,UnitsSold,UnitPrice,Discount,OrderDate
+1001,Aarav Sharma,West,Electronics,4,450.00,0.05,2026-01-15
+1002,Priya Patel,North,Furniture,2,320.00,0.10,2026-01-18
+1003,Rahul Verma,South,Technology,5,150.00,,2026-01-20
+1004,Sneha Kulkarni,West,Office Supplies,12,25.50,0.00,2026-01-22
+1005,Ananya Sen,East,Electronics,,850.00,0.15,2026-02-01
+1006,Vikram Rao,North,Technology,8,210.00,0.05,2026-02-05
+1007,Rohan Joshi,West,Furniture,3,,0.00,2026-02-10
+1008,Neha Deshmukh,South,Electronics,6,520.00,0.20,2026-02-14
+1009,Amitabh Das,East,Office Supplies,25,18.00,0.05,2026-02-18
+1010,Kavita Nair,South,Furniture,1,450.00,,2026-02-25
+1011,Siddharth Mehta,North,Electronics,7,780.00,0.12,2026-03-02
+1012,Pooja Hegde,West,Technology,10,195.00,0.08,2026-03-08
+1013,Manoj Patil,West,Office Supplies,30,12.50,0.00,2026-03-12
+1014,Tanvi Shinde,South,Furniture,,380.00,0.10,2026-03-15
+1015,Harshad Ayatode,West,Technology,6,650.00,0.15,2026-03-20

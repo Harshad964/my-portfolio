@@ -1,0 +1,16 @@
+OrderID,CustomerName,Region,Category,UnitsSold,UnitPrice,Discount,OrderDate,GrossRevenue,NetRevenue
+1001,Aarav Sharma,West,Electronics,4,450.0,0.05,2026-01-15,1800.0,1710.0
+1002,Priya Patel,North,Furniture,2,320.0,0.1,2026-01-18,640.0,576.0
+1003,Rahul Verma,South,Technology,5,150.0,0.0,2026-01-20,750.0,750.0
+1004,Sneha Kulkarni,West,Office Supplies,12,25.5,0.0,2026-01-22,306.0,306.0
+1005,Ananya Sen,East,Electronics,6,850.0,0.15,2026-02-01,5100.0,4335.0
+1006,Vikram Rao,North,Technology,8,210.0,0.05,2026-02-05,1680.0,1596.0
+1007,Rohan Joshi,West,Furniture,3,383.3333333333333,0.0,2026-02-10,1150.0,1150.0
+1008,Neha Deshmukh,South,Electronics,6,520.0,0.2,2026-02-14,3120.0,2496.0
+1009,Amitabh Das,East,Office Supplies,25,18.0,0.05,2026-02-18,450.0,427.5
+1010,Kavita Nair,South,Furniture,1,450.0,0.0,2026-02-25,450.0,450.0
+1011,Siddharth Mehta,North,Electronics,7,780.0,0.12,2026-03-02,5460.0,4804.8
+1012,Pooja Hegde,West,Technology,10,195.0,0.08,2026-03-08,1950.0,1794.0
+1013,Manoj Patil,West,Office Supplies,30,12.5,0.0,2026-03-12,375.0,375.0
+1014,Tanvi Shinde,South,Furniture,6,380.0,0.1,2026-03-15,2280.0,2052.0
+1015,Harshad Ayatode,West,Technology,6,650.0,0.15,2026-03-20,3900.0,3315.0
