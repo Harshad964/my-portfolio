@@ -13,7 +13,7 @@ export const personalInfo = {
   secondaryTitle: "Aspiring Software Developer",
   tertiaryTitle: "Python Developer",
   tagline: "I build practical software solutions and enjoy solving problems using technology.",
-  email: "harshadayatode2@gmail.com",
+  email: "harshadaitode2@gmail.com",
   phone: "+91 9665696496",
   location: "Maharashtra, India",
   graduationYear: "2027",
@@ -21,7 +21,7 @@ export const personalInfo = {
   socials: {
     github: "https://github.com/Harshad964",
     linkedin: "https://linkedin.com/in/harshad-ayatode",
-    email: "mailto:harshadayatode2@gmail.com",
+    email: "mailto:harshadaitode2@gmail.com",
   },
   resume: {
     path: "./Final_Resume.pdf",
